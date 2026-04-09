@@ -1,0 +1,3 @@
+# Simulador de Cadena de ADN
+
+El Simulador de Cadena de ADN es una aplicación interactiva quepermite gestionar dinámicamente secuencias genéticas mediante la representación de nucleótidos (A, T, C, G) como nodos individuales que contienen referencias tanto a su predecesor como a su sucesor. Esta arquitectura bidireccional facilita la ejecución en tiempo real de operaciones biológicas complejas como la mutación, el empalme (splicing), búsquedas de patrones y transcripción de secuencias complementarias, replicando con exactitud los fundamentos algorítmicos de inserción, eliminación y recorridos sobre listas dinámicas en memoria.
